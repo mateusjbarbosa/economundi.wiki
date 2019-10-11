@@ -14,6 +14,12 @@ Também existe a possibilidade de utilizar o instalador:
 ## Ubuntu
 `$ sudo snap install --classic heroku`
 
+# Criando um projeto no _Heroku_
+Inicialmente, com sua conta logada, entre no seguinte link:
+[App _Heroku_](https://dashboard.heroku.com/apps)
+
+
+
 # Realizando _Deploy_ do Banco de dados
 
 `$ heroku addons:create heroku-postgresql:hobby-dev -a <nome-projeto>`
