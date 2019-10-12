@@ -30,4 +30,4 @@ Inicialmente, com sua conta logada, entre no seguinte link:
 
 `$ heroku pg:psql -a <nome-projeto>`
 
-`$ heroku pg:psql -a economundi < <ddl.sql>`
+`$ heroku pg:psql -a <nome-projeto> < <ddl.sql>`
